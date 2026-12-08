@@ -43,7 +43,8 @@ console.log(clp(["--name", "Johnny", "-a", "20", "--location", "Earth", "--no-st
 
 ## :memo: Documentation
 
-### `clp(args)`
+### `clp(args)` <sup><small><kbd>function</kbd></small></sup>
+
 Parses the cli arguments.
 
 #### Params

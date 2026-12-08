@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `clp(args)`
+### `clp(args)` <sup><small><kbd>function</kbd></small></sup>
+
 Parses the cli arguments.
 
 #### Params
